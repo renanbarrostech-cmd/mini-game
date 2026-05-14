@@ -80,8 +80,6 @@ export default function JujutsuRunner() {
 
     const playerImage = new Image()
 
-    // coloque sua png aqui:
-    // /public/player.png
     playerImage.src = '/player.png'
 
     // =====================================
